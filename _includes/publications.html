@@ -7,7 +7,8 @@
     {% if p.authors %}<p class="work-muted">({{ p.authors }})</p>{% endif %}
     {% if p.venue %}<p class="work-venue"><em>{{ p.venue }}</em></p>{% endif %}
     {% if p.abstract %}
-    <p class="work-abstract"><button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="{{ abs_id }}"><span class="abstract-arrow" aria-hidden="true">&#x25B6;&#xFE0E;</span> Abstract</button><span class="work-abstract-text" id="{{ abs_id }}" hidden> {{ p.abstract | strip }}</span></p>
+    <div class="work-abstract"><button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="{{ abs_id }}"><span class="abstract-arrow" aria-hidden="true">&#x25B6;&#xFE0E;</span> Abstract</button>
+      <p class="work-abstract-text" id="{{ abs_id }}" hidden>{{ p.abstract | strip }}</p></div>
     {% endif %}
     {% if p.links %}
     <p class="work-links">{% for l in p.links %}<a class="pill" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>
