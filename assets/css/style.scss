@@ -53,7 +53,7 @@ section { width: 700px; }
 @media print, screen and (max-width: 1160px) {
   div.wrapper { width: auto; margin: 0; }
   header, section, footer { float: none; position: static; width: auto; }
-  header { padding-right: 320px; }
+  header { padding-right: 0; }
   section {
     border: 1px solid var(--rule);
     border-width: 1px 0;
