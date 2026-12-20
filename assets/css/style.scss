@@ -40,7 +40,8 @@ h1, h2, h3, h4, h5, h6, strong { color: var(--heading); }
 h2 { color: var(--heading-2); }
 h3, h4, h5, h6 { color: var(--heading-3); }
 a { color: var(--link); }
-a:hover, a:focus { color: var(--link-hover); }
+/* Hover: colour + underline only; the theme's bold hover shifts the text width */
+a:hover, a:focus { color: var(--link-hover); font-weight: inherit; text-decoration: underline; }
 hr { background: var(--rule); }
 @media print, screen and (max-width: 960px) {
   section { border-color: var(--rule); }
