@@ -35,7 +35,7 @@ header img.profile {
 .research-work .work-abstract { margin: 0 0 5px; }
 .research-work .work-links { display: flex; flex-wrap: wrap; gap: 6px; }
 
-/* Abstract toggle: plain text "Abstract > (click to expand)" */
+/* Abstract toggle: plain text "Abstract >"; arrow points down when open */
 button.abstract-toggle {
   padding: 0;
   border: 0;
@@ -46,6 +46,11 @@ button.abstract-toggle {
 }
 button.abstract-toggle:hover,
 button.abstract-toggle:focus-visible { text-decoration: underline; }
+button.abstract-toggle .abstract-arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+button.abstract-toggle[aria-expanded="true"] .abstract-arrow { transform: rotate(90deg); }
 
 .pill {
   display: inline-block;

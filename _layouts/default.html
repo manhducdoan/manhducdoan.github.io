@@ -33,13 +33,12 @@
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     <script>
-      // Abstract toggle: show the abstract inline after the button, hide the hint.
+      // Abstract toggle: show the abstract inline after the button (arrow rotates via CSS).
       document.querySelectorAll(".abstract-toggle").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var open = btn.getAttribute("aria-expanded") === "true";
           btn.setAttribute("aria-expanded", String(!open));
           document.getElementById(btn.getAttribute("aria-controls")).hidden = open;
-          btn.querySelector(".abstract-hint").hidden = !open;
         });
       });
     </script>
