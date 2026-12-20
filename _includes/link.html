@@ -1,0 +1,1 @@
+{% assign href = include.link.url %}{% unless href contains "://" %}{% assign href = include.link.url | relative_url %}{% endunless %}<a href="{{ href }}"{% if include.link.external %} target="_blank" rel="noopener"{% endif %}>{{ include.link.title }}</a>

@@ -1,0 +1,40 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* ---- Sidebar ---- */
+header hr { margin: 12px 0; }
+header p.contactinfo { margin: 0 0 6px; }
+header img.profile {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  margin: 12px 0 4px;
+  border-radius: 4px;
+}
+
+/* ---- Publications ---- */
+.jumpbar { font-size: 0.95em; }
+.research-work { margin-bottom: 18px; }
+.research-work h4 { margin: 20px 0 4px; font-size: 1em; }
+.research-work .work-muted { color: #6d6d6d; margin: 0 0 4px; }
+.research-work .work-venue { margin: 0 0 6px; }
+.work-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; }
+.work-actions details { flex-basis: 100%; order: 1; }
+.work-actions details[open] .work-abstract { margin: 8px 0 0; }
+.work-actions details:not([open]) { flex-basis: auto; order: 0; }
+
+.pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #eef5fb;
+  color: #1f6396;
+  font-size: 0.85em;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.pill::-webkit-details-marker { display: none; }
+.pill:hover { background: #dcebf7; text-decoration: none; }

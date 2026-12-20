@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ "/" | relative_url }}">{{ site.title }}</a></h1>
+        <p>{{ site.description }}</p>
+        {% if site.photo %}
+          <img class="profile" src="{{ site.photo | relative_url }}" alt="Photo of {{ site.title }}">
+        {% endif %}
+        <hr>
+        {% for link in site.data.links %}
+          {% if link.items %}
+          <p class="contactinfo">{{ link.title }}: {% for item in link.items %}{% include link.html link=item %}{% unless forloop.last %} | {% endunless %}{% endfor %}</p>
+          {% else %}
+          <p class="contactinfo">{% include link.html link=link %}</p>
+          {% endif %}
+        {% endfor %}
+        {% if site.email %}
+          <p class="contactinfo"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        {% endif %}
+      </header>
+      <section>
+        {{ content }}
+      </section>
+      <footer>
+        <p><small>Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+      </footer>
+    </div>
+    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+# Publications grouped into sections. Each section gets an anchor and a jump-link bar.
+# Paper fields: title, url (optional), authors (co-authors, optional),
+# venue (optional), abstract (optional), links (optional list of {name, url}).
+
+- section: Working Projects
+  id: working-projects
+  papers:
+    - title: Subjective Expectations about Labor Market Outcomes and Economic Behavior
+      authors: supervised by <a href="https://sites.google.com/site/arneuhlendorff/">Prof. Arne Uhlendorff</a>
+
+- section: Pre-doctoral Publications
+  id: publications
+  papers:
+    - title: "Trade Liberalization and Human Capital Investment: Evidence from Vietnam"
+      url: https://doi.org/10.67913/vner/2026.1.1.2
+      venue: Vietnamese Economic Review, 1(1), 16–45, 2026. Bachelor's thesis (writing sample)
+
+    - title: "To Trust or not to Trust, That's the Question: The Impact of General Trust on Household Income in Rural Vietnam"
+      url: https://wseas.com/journals/articles.php?id=10341
+      authors: with <a href="https://cepm.ftu.edu.vn/do-ngoc-kien/">N. K. Do</a> and C. A. Pham
+      venue: WSEAS Transactions on Business and Economics, 22, 314–321, 2025
+
+    - title: "Effects of Water Scarcity Awareness and Climate Change Belief on Recycled Water Usage Willingness: Evidence from New Mexico, United States"
+      authors: with M. H. Nguyen, H. K. Dong, et al.
+      venue: The VMOST Journal of Social Sciences and Humanities, 66(1), 62–75, 2024

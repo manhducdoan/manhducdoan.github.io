@@ -1,0 +1,20 @@
+# Sidebar navigation. Set external: true to open in a new tab.
+# A link with `items` renders as "Title: item1 | item2" on one line.
+- title: Bio
+  url: /
+- title: CV
+  items:
+    - title: English
+      url: /cv/DOAN_CV.pdf
+      external: true
+    - title: Français
+      url: /cv/DOAN_CV_FR.pdf
+      external: true
+- title: Research
+  url: /#research
+- title: GitHub
+  url: https://github.com/manhducdoan
+  external: true
+- title: LinkedIn
+  url: https://www.linkedin.com/in/manhducdoan/
+  external: true
