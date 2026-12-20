@@ -3,17 +3,76 @@
 
 @import "{{ site.theme }}";
 
-/* ---- Colours: dark blue instead of the theme's light blue ---- */
-$blue: #0b3a6e;
-$blue-hover: #062649;
-$blue-bg: #e6edf5;
-$blue-bg-hover: #d6e1ee;
+/* ---- Colour tokens: light (default) and dark ---- */
+:root {
+  --bg: #fff;
+  --text: #000;
+  --heading: #222;
+  --heading-2: #393939;
+  --heading-3: #494949;
+  --link: #0b3a6e;
+  --link-hover: #062649;
+  --rule: #e5e5e5;
+  --pill-bg: #e6edf5;
+  --pill-bg-hover: #d6e1ee;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #15171a;
+  --text: #e4e4e4;
+  --heading: #f2f2f2;
+  --heading-2: #ececec;
+  --heading-3: #d8d8d8;
+  --link: #8fb8ea;
+  --link-hover: #bcd5f5;
+  --rule: #33373d;
+  --pill-bg: #1f2a38;
+  --pill-bg-hover: #2a3a4e;
+  color-scheme: dark;
+}
 
-a { color: $blue; }
-a:hover, a:focus { color: $blue-hover; }
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+h1, h2, h3, h4, h5, h6, strong { color: var(--heading); }
+h2 { color: var(--heading-2); }
+h3, h4, h5, h6 { color: var(--heading-3); }
+a { color: var(--link); }
+a:hover, a:focus { color: var(--link-hover); }
+hr { background: var(--rule); }
+@media print, screen and (max-width: 960px) {
+  section { border-color: var(--rule); }
+}
 
-/* ---- Body text in black (theme default is grey #727272) ---- */
-body { color: #000; }
+/* ---- Light/dark toggle, fixed in the top-right corner ---- */
+.theme-toggle {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+.theme-toggle:hover, .theme-toggle:focus-visible { border-color: var(--link); color: var(--link); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .icon-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+/* Keep the button clear of the name on narrow screens */
+@media screen and (max-width: 960px) {
+  body { padding-top: 60px; }
+}
 
 /* ---- Sidebar ---- */
 header hr { margin: 12px 0; }
@@ -56,9 +115,9 @@ button.abstract-toggle[aria-expanded="true"] .abstract-arrow { transform: rotate
   display: inline-block;
   padding: 2px 10px;
   border-radius: 999px;
-  background: $blue-bg;
-  color: $blue;
+  background: var(--pill-bg);
+  color: var(--link);
   font-size: 0.85em;
   font-weight: 700;
 }
-.pill:hover { background: $blue-bg-hover; text-decoration: none; }
+.pill:hover { background: var(--pill-bg-hover); text-decoration: none; }
