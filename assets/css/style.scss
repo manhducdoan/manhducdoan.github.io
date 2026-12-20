@@ -102,6 +102,9 @@ header img.profile {
   border-radius: 4px;
 }
 
+/* ---- Footer: small footnote-style line ---- */
+footer p.footnote { margin: 0; font-size: 11px; color: var(--text); opacity: 0.75; }
+
 /* ---- Publications ---- */
 .research-work { margin-bottom: 18px; }
 .research-work h4 { margin: 20px 0 4px; font-size: 1em; }
