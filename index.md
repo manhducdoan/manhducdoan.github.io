@@ -21,6 +21,8 @@ I earned my Bachelor's in International Economics from
 
 **Email:** [manh-duc.doan@polytechnique.edu](mailto:manh-duc.doan@polytechnique.edu), [manhduc.doan03@gmail.com](mailto:manhduc.doan03@gmail.com)
 
+<hr>
+
 ## Research {#research}
 
 {% include publications.html %}
