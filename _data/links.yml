@@ -1,19 +1,5 @@
 # Sidebar lines under the photo. Set external: true to open in a new tab.
 # A line with `items` renders as "Title: item1 | item2".
-- title: CV
-  items:
-    - title: English
-      url: /cv/DOAN_CV.pdf
-      external: true
-    - title: Français
-      url: /cv/DOAN_CV_FR.pdf
-      external: true
-- title: Email
-  items:
-    - title: manh-duc.doan@polytechnique.edu
-      url: mailto:manh-duc.doan@polytechnique.edu
-    - title: manhduc.doan03@gmail.com
-      url: mailto:manhduc.doan03@gmail.com
 - title: The Society of Young Vietnamese Economists
   url: https://syve-econ.github.io/
   external: true
