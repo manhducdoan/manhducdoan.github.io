@@ -19,8 +19,7 @@ Johns Hopkins University, the World Bank, and the University of Copenhagen.
 I earned my Bachelor's in International Economics from
 [Foreign Trade University](https://english.ftu.edu.vn/) in Hanoi with highest distinction in 2025.
 
-**Email:** [manh-duc.doan@polytechnique.edu](mailto:manh-duc.doan@polytechnique.edu), [manhduc.doan03@gmail.com](mailto:manhduc.doan03@gmail.com)<br>
-**Curriculum Vitae:** [English]({{ "/cv/DOAN_CV.pdf" | relative_url }}){:target="_blank" rel="noopener"}, [Français]({{ "/cv/DOAN_CV_FR.pdf" | relative_url }}){:target="_blank" rel="noopener"}
+**Email:** [manh-duc.doan@polytechnique.edu](mailto:manh-duc.doan@polytechnique.edu), [manhduc.doan03@gmail.com](mailto:manhduc.doan03@gmail.com)
 
 ## Research {#research}
 
