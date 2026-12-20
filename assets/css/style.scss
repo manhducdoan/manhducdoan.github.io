@@ -46,6 +46,22 @@ hr { background: var(--rule); }
   section { border-color: var(--rule); }
 }
 
+/* ---- Wider layout, matching the reference site (1060px page, 700px content) ---- */
+.wrapper { width: 1060px; }
+section { width: 700px; }
+/* Stack the sidebar above the content earlier, since the wider page needs 1160px */
+@media print, screen and (max-width: 1160px) {
+  div.wrapper { width: auto; margin: 0; }
+  header, section, footer { float: none; position: static; width: auto; }
+  header { padding-right: 320px; }
+  section {
+    border: 1px solid var(--rule);
+    border-width: 1px 0;
+    padding: 20px 0;
+    margin: 0 0 20px;
+  }
+}
+
 /* ---- Light/dark toggle, fixed in the top-right corner ---- */
 .theme-toggle {
   position: fixed;
@@ -70,7 +86,7 @@ hr { background: var(--rule); }
 :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 /* Keep the button clear of the name on narrow screens */
-@media screen and (max-width: 960px) {
+@media screen and (max-width: 1160px) {
   body { padding-top: 60px; }
 }
 
@@ -81,7 +97,7 @@ header p.contactinfo.multi a { white-space: nowrap; }
 header img.profile {
   display: block;
   width: 100%;
-  max-width: 220px;
+  max-width: 270px;
   margin: 12px 0 4px;
   border-radius: 4px;
 }
