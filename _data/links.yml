@@ -1,5 +1,14 @@
 # Sidebar lines under the photo. Set external: true to open in a new tab.
-# A line with `items` renders as "Title: item1 | item2".
+# A line with `items` renders as "Title: item1<sep>item2" (sep defaults to " | ").
+- title: Curriculum Vitae
+  sep: ", "
+  items:
+    - title: English
+      url: /cv/DOAN_CV.pdf
+      external: true
+    - title: Français
+      url: /cv/DOAN_CV_FR.pdf
+      external: true
 - title: The Society of Young Vietnamese Economists
   url: https://syve-econ.github.io/
   external: true
