@@ -12,6 +12,9 @@ $blue-bg-hover: #d6e1ee;
 a { color: $blue; }
 a:hover, a:focus { color: $blue-hover; }
 
+/* ---- Body text in black (theme default is grey #727272) ---- */
+body { color: #000; }
+
 /* ---- Sidebar ---- */
 header hr { margin: 12px 0; }
 header p.contactinfo { margin: 0 0 6px; }
@@ -27,40 +30,22 @@ header img.profile {
 /* ---- Publications ---- */
 .research-work { margin-bottom: 18px; }
 .research-work h4 { margin: 20px 0 4px; font-size: 1em; }
-.research-work .work-muted { color: #6d6d6d; margin: 0 0 4px; }
+.research-work .work-muted { margin: 0 0 4px; }
 .research-work .work-venue { margin: 0 0 6px; }
 .research-work .work-abstract { margin: 0 0 5px; }
-.research-work .work-abstract-text { color: #6d6d6d; }
 .research-work .work-links { display: flex; flex-wrap: wrap; gap: 6px; }
 
-/* Abstract toggle pill, matching the reference design */
+/* Abstract toggle: plain text "Abstract > (click to expand)" */
 button.abstract-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 2px 8px;
+  padding: 0;
   border: 0;
-  border-radius: 999px;
-  background: $blue-bg;
-  color: $blue;
+  background: none;
+  color: inherit;
   font: inherit;
-  font-weight: 700;
   cursor: pointer;
 }
 button.abstract-toggle:hover,
-button.abstract-toggle:focus-visible { background: $blue-bg-hover; color: $blue-hover; }
-button.abstract-toggle .abstract-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.2em;
-  height: 1.2em;
-  border-radius: 999px;
-  background: $blue;
-  color: #fff;
-  font-size: 0.72em;
-  line-height: 1;
-}
+button.abstract-toggle:focus-visible { text-decoration: underline; }
 
 .pill {
   display: inline-block;
