@@ -16,8 +16,8 @@ on the networks of political and business elites, and at the
 where I designed and ran large household, retailer, and firm surveys for projects with
 Johns Hopkins University, the World Bank, and the University of Copenhagen.
 
-I received my Bachelor's in International Economics from
-[Foreign Trade University](https://english.ftu.edu.vn/) in Hanoi with highest distinction.
+I earned my Bachelor's in International Economics from
+[Foreign Trade University](https://english.ftu.edu.vn/) in Hanoi with highest distinction in 2025.
 
 ## Research {#research}
 
