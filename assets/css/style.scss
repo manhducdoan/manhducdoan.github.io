@@ -114,7 +114,7 @@ footer p.footnote { margin: 0; font-size: 11px; color: var(--text); opacity: 0.7
 .research-work .work-abstract { margin: 0 0 5px; }
 .research-work .work-links { display: flex; flex-wrap: wrap; gap: 6px; }
 
-/* Abstract toggle: plain text "Abstract >"; arrow points down when open */
+/* Abstract toggle: "▶ Abstract"; triangle points down when open */
 button.abstract-toggle {
   padding: 0;
   border: 0;
@@ -127,6 +127,7 @@ button.abstract-toggle:hover,
 button.abstract-toggle:focus-visible { text-decoration: underline; }
 button.abstract-toggle .abstract-arrow {
   display: inline-block;
+  font-size: 0.75em;
   transition: transform 0.15s ease;
 }
 button.abstract-toggle[aria-expanded="true"] .abstract-arrow { transform: rotate(90deg); }
