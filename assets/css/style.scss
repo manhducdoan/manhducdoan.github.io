@@ -3,9 +3,19 @@
 
 @import "{{ site.theme }}";
 
+/* ---- Colours: dark blue instead of the theme's light blue ---- */
+$blue: #0b3a6e;
+$blue-hover: #062649;
+$blue-bg: #e6edf5;
+$blue-bg-hover: #d6e1ee;
+
+a { color: $blue; }
+a:hover, a:focus { color: $blue-hover; }
+
 /* ---- Sidebar ---- */
 header hr { margin: 12px 0; }
 header p.contactinfo { margin: 0 0 6px; }
+header p.contactinfo.multi a { white-space: nowrap; }
 header img.profile {
   display: block;
   width: 100%;
@@ -15,26 +25,50 @@ header img.profile {
 }
 
 /* ---- Publications ---- */
-.jumpbar { font-size: 0.95em; }
 .research-work { margin-bottom: 18px; }
 .research-work h4 { margin: 20px 0 4px; font-size: 1em; }
 .research-work .work-muted { color: #6d6d6d; margin: 0 0 4px; }
 .research-work .work-venue { margin: 0 0 6px; }
-.work-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; }
-.work-actions details { flex-basis: 100%; order: 1; }
-.work-actions details[open] .work-abstract { margin: 8px 0 0; }
-.work-actions details:not([open]) { flex-basis: auto; order: 0; }
+.research-work .work-abstract { margin: 0 0 5px; }
+.research-work .work-abstract-text { color: #6d6d6d; }
+.research-work .work-links { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Abstract toggle pill, matching the reference design */
+button.abstract-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 999px;
+  background: $blue-bg;
+  color: $blue;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button.abstract-toggle:hover,
+button.abstract-toggle:focus-visible { background: $blue-bg-hover; color: $blue-hover; }
+button.abstract-toggle .abstract-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 999px;
+  background: $blue;
+  color: #fff;
+  font-size: 0.72em;
+  line-height: 1;
+}
 
 .pill {
   display: inline-block;
   padding: 2px 10px;
   border-radius: 999px;
-  background: #eef5fb;
-  color: #1f6396;
+  background: $blue-bg;
+  color: $blue;
   font-size: 0.85em;
   font-weight: 700;
-  cursor: pointer;
-  list-style: none;
 }
-.pill::-webkit-details-marker { display: none; }
-.pill:hover { background: #dcebf7; text-decoration: none; }
+.pill:hover { background: $blue-bg-hover; text-decoration: none; }

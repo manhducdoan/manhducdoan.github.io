@@ -1,6 +1,7 @@
-# Publications grouped into sections. Each section gets an anchor and a jump-link bar.
+# Publications grouped into sections.
 # Paper fields: title, url (optional), authors (co-authors, optional),
-# venue (optional), abstract (optional), links (optional list of {name, url}).
+# venue (optional), abstract (optional; adds the "Abstract" toggle),
+# links (optional list of {name, url}).
 
 - section: Working Projects
   id: working-projects
@@ -14,12 +15,39 @@
     - title: "Trade Liberalization and Human Capital Investment: Evidence from Vietnam"
       url: https://doi.org/10.67913/vner/2026.1.1.2
       venue: Vietnamese Economic Review, 1(1), 16–45, 2026. Bachelor's thesis (writing sample)
+      abstract: >
+        Exploiting a quasi-natural experiment--the Vietnam-U.S. Bilateral Trade Agreement (BTA) - I
+        investigate the impact of trade liberalization on children's human capital investment in Vietnam.
+        Using regional variation in export tariff uncertainty due to the BTA, I find that children in
+        provinces more exposed to tariff reductions were more likely to engage in work rather than attend
+        school. The effects were more pronounced among boys, older children, rural children, and those with
+        less-educated parents. These negative effects are driven by the rise in child labor, with suggestive
+        evidence of higher local wages in more-exposed provinces. The findings indicate that trade
+        liberalization has increased the opportunity cost of education. These results remain robust across
+        various alternative estimations.
 
     - title: "To Trust or not to Trust, That's the Question: The Impact of General Trust on Household Income in Rural Vietnam"
       url: https://wseas.com/journals/articles.php?id=10341
       authors: with <a href="https://cepm.ftu.edu.vn/do-ngoc-kien/">N. K. Do</a> and C. A. Pham
       venue: WSEAS Transactions on Business and Economics, 22, 314–321, 2025
-
-    - title: "Effects of Water Scarcity Awareness and Climate Change Belief on Recycled Water Usage Willingness: Evidence from New Mexico, United States"
-      authors: with M. H. Nguyen, H. K. Dong, et al.
-      venue: The VMOST Journal of Social Sciences and Humanities, 66(1), 62–75, 2024
+      abstract: >
+        There is consensus that social capital, through social networks and other social interactions, has a
+        clear influence on economic outcomes. Less consensus is paid on the impact of general trust. We
+        developed a framework of multidimensional social capital reflecting a type of resource arising from
+        social interactions, embedded in relationships or social structures, maintained through social
+        connections and mobilized to support collective coordinated actions. General trust is proxied by two
+        questions: "In general, do you believe that most people can be trusted?" and "In general, do you think
+        one should not be overly cautious in dealing with others?" in the survey carried out in 4 provinces
+        Quang Ninh, Hai Phong, Ha Nam, Nam Dinh and utilize the multi-level fixed effects regression to
+        estimate the impact of general trust. Our empirical results show that general trust affects household
+        income in two ways. On one hand, households that place excessive trust in the community, believing
+        that most people can be trusted, face significant negative impacts (25.5%) on their income.
+        Conversely, a trusting yet not overly lenient attitude has a positive effect (27.8%). Our results
+        extend Kien and Minamoto’s (2021) findings. The impact of general trust in the form of believing that
+        most people in the community are trustworthy is negative, implying that such general trust can be
+        naïve and gullible, leading to erroneous decisions. On one hand, general trust facilitates
+        decision-making and reduces transaction costs, thereby enhancing economic efficiency. As a
+        characteristic of rural Vietnam, general trust in some cases manifests as leniency, a lack of
+        principles, and carelessness rather than an effort to promote cooperation among parties. This misuse
+        of social capital - considered a collective community resource - can lead to exploitation for
+        wrongful purposes and erode social capital not only in this dimension but also in others.
