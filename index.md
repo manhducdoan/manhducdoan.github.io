@@ -9,7 +9,7 @@ I am a Master's student in Economics at
 My interests are in development economics, political economy, and labor economics.
 
 From 2024 to 2026, I worked as research assistant to Profs.
-[Quoc-Anh Do](https://sites.google.com/site/qaquocanhdo/) (Monash) and
+[Quoc-Anh Do](https://quocanhdo.github.io/) (Monash) and
 [Kieu-Trang Nguyen](https://sites.google.com/view/kieutrangnguyen/home) (Melbourne)
 on the networks of political and business elites, and at the
 [Development and Policies Research Center (DEPOCEN)](https://depocen.org/en/) in Hanoi,
